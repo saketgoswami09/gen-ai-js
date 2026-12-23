@@ -1,0 +1,27 @@
+{
+  "name": "gen-ai-js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "types": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.30.1",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "git": "^0.1.5",
+    "openai": "^7.80.0"
+  }
+}
